@@ -5,15 +5,21 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="e23abc73-3ad4-45e8-9119-5bc217591a98" name="Changes" comment="Basic of python">
-      <change afterPath="$PROJECT_DIR$/.idea/GenAI Course.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.agent.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.ask.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.edit.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Comprehension.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Cosine Similarity.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DataClass &amp; Pydantic.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Datetime module.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Exception Handling.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/File Handling.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Module_0/OOPs- 2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Module_0/OOPs- Class Vs Static Method.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Module_0/OOPs- imp.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Module_0/OOPs.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Module_0/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Module_1/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Package.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Str_List_Dict_Methods.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Python Functions.py" beforeDir="false" afterPath="$PROJECT_DIR$/Python Functions.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -46,8 +52,26 @@
   "keyToString": {
     "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.ABC.executor": "Run",
+    "Python.Comprehension.executor": "Run",
+    "Python.Cosine Similarity.executor": "Run",
+    "Python.DataClass & Pydantic.executor": "Run",
+    "Python.Dataclass.executor": "Run",
+    "Python.Datetime module.executor": "Run",
+    "Python.Exception Handling.executor": "Run",
+    "Python.File Handling.executor": "Run",
+    "Python.OOPs- 2.executor": "Run",
+    "Python.OOPs- Class Vs Static Method.executor": "Run",
+    "Python.OOPs- imp.executor": "Run",
+    "Python.OOPs.executor": "Run",
     "Python.Python Basic.executor": "Run",
     "Python.Python Functions.executor": "Run",
+    "Python.Str_List_Dict_Methods.executor": "Run",
+    "Python.Test.executor": "Run",
+    "Python.Writing to file.executor": "Run",
+    "Python.XYZ.executor": "Run",
+    "Python.test.executor": "Run",
+    "Python.test2.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -57,6 +81,12 @@
     "settings.editor.selected.configurable": "preferences.pluginManager"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\sujit\PycharmProjects\GenAI Course" />
+      <recent name="C:\Users\sujit\PycharmProjects\GenAI Course\Module_0" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -80,28 +110,20 @@
       <option name="project" value="LOCAL" />
       <updated>1764122325583</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Basic of python">
+      <option name="closed" value="true" />
+      <created>1764299267227</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1764299267227</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Basic of python" />
     <option name="LAST_COMMIT_MESSAGE" value="Basic of python" />
-  </component>
-  <component name="XDebuggerManager">
-    <breakpoint-manager>
-      <breakpoints>
-        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
-          <url>file://$PROJECT_DIR$/Python Functions.py</url>
-          <line>175</line>
-          <option name="timeStamp" value="1" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
-          <url>file://$PROJECT_DIR$/Python Functions.py</url>
-          <line>176</line>
-          <option name="timeStamp" value="2" />
-        </line-breakpoint>
-      </breakpoints>
-    </breakpoint-manager>
   </component>
   <component name="github-copilot-workspace">
     <instructionFileLocations>

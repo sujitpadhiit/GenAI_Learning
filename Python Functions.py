@@ -3,14 +3,14 @@
 #-----------------------------------------------
 
 
-def multiply(a: int, b=3)-> int:    # always pass the default parameter at the end
+def multiply(a, b=3)-> int:    # always pass the default parameter at the end
     """Returns the product of a and b.
     Args / Parameters:
         a (int): The first number
         b (int): The second number.
     Returns product of 2 numbers """
     return a * b
-y = multiply(10.6)  #multiply(a: int, b: int): int here is just a hint to the user python does not enforce it as it has no compiler
+y = multiply(10)  #multiply(a: int, b: int): int here is just a hint to the user python does not enforce it as it has no compiler
 print(y)
 print('-'*40)
 z = multiply('Hello ',5) #String can also be multiplied with an integer
@@ -47,7 +47,7 @@ print('-'*40)
 #-----------------------------------------------
 #Positional Arguments vs Keyword Arguments
 #-----------------------------------------------
-def add_numbers(*args):
+def add_numbers(*args): #ultiple positional arguments
     """Returns the sum of all numbers passed as arguments.
     Args / Parameters:
         *args: Variable length argument list.
@@ -76,7 +76,7 @@ print('-'*40)
 #-----------------------------------------------
 #Combination of Positional and Keyword Arguments
 #-----------------------------------------------
-def mixed_arguments(a, b=2, *args, c, d=100, **kwargs):
+def mixed_arguments(a, b=2, *args, c, d=100, **kwargs): # combination of all types of arguments
     """Demonstrates the use of positional, default, variable length and keyword arguments.
     Args / Parameters:
         a: Positional argument.
@@ -90,7 +90,7 @@ def mixed_arguments(a, b=2, *args, c, d=100, **kwargs):
     print(f'Default keyword argument c: {c}')
     print(f'Default keyword argument d: {d}')
     print(f'Keyword arguments kwargs: {kwargs}')
-mixed_arguments(10, 20, 30, 40, c=300, name='Bob', age=25)
+mixed_arguments(10,20, 30, 40, c=300,d=200, name='Bob', age=25) #do i have to pass b here? yes, positional arguments must be passed in order
 print('-'*40)
 #-----------------------------------------------
 #Global Keyword - Not a good practice to use global variables
@@ -257,3 +257,19 @@ print('List Comprehensions')
 #-----------------------------------------------
 square = [x*x for x in range(1,10)]
 print(square)
+print('-'*40)
+even_num = [x for x in range(1,51) if x%2==0]
+print(even_num)
+print('-'*40)
+#-----------------------------------------------
+print('Dictionary Comprehensions')
+#-----------------------------------------------
+square_dict = {x: x*x for x in range(1,6)}
+print(square_dict)
+print('-'*40)
+#-----------------------------------------------
+print('Lambda with map() function')
+#-----------------------------------------------
+numbers = [1, 2, 3, 4, 5]
+square_num = list(map(lambda x: x**2, numbers))
+print(square_num)
