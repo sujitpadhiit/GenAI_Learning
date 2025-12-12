@@ -1,0 +1,3 @@
+I am Sujit.
+I love programming.
+Python is very powerful.

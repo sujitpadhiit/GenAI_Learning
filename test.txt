@@ -1,0 +1,54 @@
+# What is __init__?
+# Think of a class as a factory that makes cars.
+# The __init__ method is like the setup process in the factory.
+# When you ask the factory to make a new car, it runs the setup process to decide what color, model, and features the car should have.
+# In Python, when you create an object (like Car()), Python runs the __init__ method to set up that object’s initial data.
+
+# What is self?
+# self is like the factory worker who is building that specific car.
+# The worker knows which car they are working on and can attach parts (data) to it.
+# In code, self lets you store and access the data for each individual object.
+
+#__init__ and self together:
+#When you create a new object of a class, Python automatically calls the __init__ method and passes the new object as the first argument (self).
+#This way, __init__ can set up the object with the data you provide when you create it.
+
+#basically , __init__ initializes the object with specific data when it is created, and self refers to that specific object being created.
+#without __init__ (constructor)
+#self allows you to set and get data for each object separately.
+#self is always the first parameter of any method in a class, including __init__.
+#self is not a keyword, you can use any name, but using self is a strong convention in Python.
+#self creates a memory space for each object to store its own data. without self, all objects would share the same data as no unique memory space would be allocated.
+
+#why class is needed?
+#Classes help in organizing code, reusing code, and modeling real-world entities.
+#Classes provide a way to bundle data and functionality together.
+#Classes promote code reusability through inheritance.
+#Classes help in managing complexity by providing abstraction and encapsulation.
+#Classes enable polymorphism, allowing the same interface to be used for different underlying forms (data types).
+#Classes are fundamental to Object-Oriented Programming (OOP) and help in creating modular and maintainable code.
+#Classes are used in many real-world applications, such as web development, game development, data analysis, postal systems, banking systems, etc.
+# why use OOPs?
+
+#class level vs instance level
+#class level - attributes and methods that are shared by all instances of the class.
+# These class level attributes and methods are defined directly within the class and are not tied to any specific instance.
+#instance level - attributes and methods that are specific to each instance of the class.
+# These instance level attributes and methods are defined within the __init__ method or other instance methods and are tied to a specific instance of the class.
+class Car:
+    # class level attribute
+    wheels = 4
+
+    def __init__(self, make, model, year):
+        # instance level attributes
+        self.make = make
+        self.model = model
+        self.year = year
+
+    # instance level method
+    def display_info(self):
+        return f'{self.year} {self.make} {self.model} with {Car.wheels} wheels.'
+# create instances of the class
+car1 = Car('Toyota', 'Camry', 2020)
+car2 = Car('Honda', 'Civic', 2019)
+print(car1.display_info())
